@@ -19,7 +19,7 @@
 	<packaging>pom</packaging>
 	<name>OpenDDR W3C Examples for Java</name>
 	<description>OpenDDR Java W3C Examples</description>
-	<url>http://openddr.mobi/</url>
+	<url>https://openddrmobi.github.io/</url>
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

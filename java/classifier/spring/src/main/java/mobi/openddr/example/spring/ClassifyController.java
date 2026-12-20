@@ -44,12 +44,17 @@ public class ClassifyController {
     public String classify(HttpServletRequest request, HttpServletResponse response, ModelMap model,
             @RequestParam(value = "ua", required = false) String ua) throws Exception {
 
+    	String ch;
+    	
         log.info("classify() ua: '" + ua + "'");
 
         if (ua == null || ua.isEmpty()) {
-            ua = request.getHeader("User-Agent");
+            ua = request.getHeader("User-Agent");            
         }
 
+        ch = request.getHeader("Accept-CH");
+        log.info("classify() ch: '" + ch + "'");
+        
         long start = System.nanoTime();
 
         Device device = classifier.classify(ua);

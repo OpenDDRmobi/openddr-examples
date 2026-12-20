@@ -21,6 +21,9 @@
 <title>OpenDDR Servlet Example</title>
 </head>
 <body>
+ <%
+  response.setHeader("Accept-CH", "Viewport-Width, Width, Sec-CH-UA-Platform-Version, Sec-CH-UA-Model, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version-List");
+ %>
 <pre>
 <h1>OpenDDR Servlet Example</h1>
 <a href="version.jsp">version</a>

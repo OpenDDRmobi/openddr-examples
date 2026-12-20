@@ -17,7 +17,7 @@
 	<packaging>pom</packaging>
 	<name>OpenDDR Classifier Examples for Java</name>
 	<description>OpenDDR Java Classifier Examples</description>
-	<url>http://openddr.mobi/</url>
+	<url>https://openddrmobi.github.io/</url>
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -38,14 +38,14 @@
 			</dependency>
 			<dependency>
 				<groupId>javax.servlet</groupId>
-				<artifactId>servlet-api</artifactId>
-				<version>2.5</version>
+				<artifactId>javax.servlet-api</artifactId>
+				<version>4.0.1</version>
 				<scope>provided</scope>
 			</dependency>
 			<dependency>
 				<groupId>javax.servlet.jsp</groupId>
-				<artifactId>jsp-api</artifactId>
-				<version>2.1</version>
+				<artifactId>javax.servlet.jsp-api</artifactId>
+				<version>2.3.1</version>
 				<scope>provided</scope>
 			</dependency>
 		</dependencies>

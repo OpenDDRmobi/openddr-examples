@@ -17,18 +17,23 @@ package mobi.openddr.example.servlet;
 
 import java.io.IOException;
 import java.io.Writer;
+import java.util.Collection;
+import java.util.Enumeration;
 
 import javax.servlet.ServletException;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 import mobi.openddr.classifier.Classifier;
 import mobi.openddr.classifier.loader.LoaderOption;
 import mobi.openddr.classifier.model.Device;
 
 /**
- * @version 1.2
+ * @version 1.5
  * @author Reza Naghibi
  * @author Werner Keil
  */
@@ -39,7 +44,10 @@ public class ClassifyServlet extends HttpServlet {
 	 */
 	private static final long serialVersionUID = -5231604595735057872L;
 
-	private static final String DEFAULT_URL = "http://openddr.mobi/data/latest/";
+	private static final String DEFAULT_URL = "https://openddrmobi.github.io/data/latest/";
+	
+	private static final Logger log = LogManager.getLogger(ClassifyServlet.class);
+	
 	@Override
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
@@ -49,6 +57,20 @@ public class ClassifyServlet extends HttpServlet {
 			ua = request.getHeader("User-Agent");
 		}
 
+		log.info("classify() ua: '" + ua + "'");
+		
+		Enumeration<String> requestHeaderNames = request.getHeaderNames();
+
+	    if (requestHeaderNames != null) {
+	            while (requestHeaderNames.hasMoreElements()) {
+	            	String headerName = requestHeaderNames.nextElement();    
+	            	System.out.println(headerName + ": " + request.getHeader(headerName));
+	            }
+	    }
+	
+        final String ch = request.getHeader("sec-ch-ua");
+        System.out.println("classify() ch: '" + ch + "'");
+        
 		long start = System.nanoTime();
 		final Classifier classifier = Classifier.builder().with(LoaderOption.URL, DEFAULT_URL).build();
 		final Device device = classifier.classifyDevice(ua);
@@ -59,8 +81,18 @@ public class ClassifyServlet extends HttpServlet {
 		sb.append(diff).append(",\n\"result\":").append(device.toString()).append("\n}");
 
 		response.setHeader("Content-Type", "application/json");
-
-		Writer writer = response.getWriter();
+		//response.setHeader("Accept-CH", "Viewport-Width, Width");
+		
+		Collection<String> responseHeaderNames = response.getHeaderNames();
+	    if (responseHeaderNames != null) {
+	    	for (String responseHeaderName : responseHeaderNames) {                
+            	System.out.println(responseHeaderName + ": " + response.getHeader(responseHeaderName));
+            }
+	    } else {
+	    	System.out.println("No Response Headers");
+	    }
+		    
+		Writer writer = response.getWriter();		
 		writer.write(sb.toString());
 		writer.flush();
 	}

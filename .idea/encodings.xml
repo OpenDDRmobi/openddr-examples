@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/java/classifier/flow/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/flow/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/mvc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/mvc/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/servlet/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/servlet/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/spring/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/spring/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/classifier/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/console/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/console/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/filter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/filter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/java/w3c/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
